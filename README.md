@@ -8,6 +8,9 @@
 - <b>Java</b>
   - [Business System for Hat Manufacturer](https://github.com/atacankais/Hattmakarna)
 
+- <b>JavaScript (Chrome Extension)</b>
+  - [Hide Element Picker](https://github.com/atacankais/hide-element-picker) – click any element on a web page to hide it, saved per website
+
 
 <h2>🎓 Education</h2>
 - Bachelor of Science in Information Systems, Örebro University, 2024<br/>
