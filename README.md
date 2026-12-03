@@ -6,10 +6,10 @@ I build scalable ServiceNow solutions: scoped applications, API integrations and
 
 <h2>🛠️ What I work with in ServiceNow</h2>
 
-- Application development: scoped applications, Business Rules, Script Includes, Flow Designer, Service Portal
+- Application development: Scoped Applications, Business Rules, Script Includes, Flow Designer, Service Portal
 - Integrations: REST APIs, Scripted REST APIs, IntegrationHub
-- ITSM and ITOM: incident and change management, CMDB, Discovery, event and alert management
-- Security and quality: ACL-based security design, role management, code standards before deployment
+- ITSM and ITOM: Incident and Change management, CMDB, Discovery, Event and Alert Management
+- Security and Quality: ACL-based security design, role management, code standards before deployment
 - Mentoring junior developers and trainees
 
 <h2>📜 Certifications</h2>
@@ -36,11 +36,10 @@ I build scalable ServiceNow solutions: scoped applications, API integrations and
 
 <h2>💼 Skills</h2>
 - ServiceNow: Development & Configuration, Flow Designer, Scripted REST APIs, IntegrationHub, Scoped Applications, CMDB<br/>
-- Programming Languages: JavaScript, C#.NET, Java, C, Python<br/>
-- Web Development: React.js, Node.js, HTML/CSS, XML/JSON<br/>
-- Mobile Development: React Native<br/>
+- Programming Languages: JavaScript, Java,<br/>
+- Web Development: JavaScript, HTML/CSS, XML/JSON<br/>
 - Database Management: SQL<br/>
-- Tools: Postman, Git, Linux<br/>
+- Tools: Postman, Git<br/>
 - Ways of working: Agile/Scrum, Business Analysis & Requirement Gathering<br/>
 
 <h2> 🤳 Connect with me:</h2>
