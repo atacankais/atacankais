@@ -1,4 +1,4 @@
-<h1>Hi, I'm Atacan! <br/>A <a href="https://www.linkedin.com/in/atacan-kais/">ServiceNow Developer</a> with a Bachelor of Science in Informatics</h1>
+<h1>Hi, I'm Atacan! <br/>A <a href="https://www.linkedin.com/in/atacan-kais/">ServiceNow Developer</a> with a Bachelor of Science in Informatics 👨‍💻</h1> 
 
 ServiceNow Developer | CSA / CAD / CIS-DF
 
