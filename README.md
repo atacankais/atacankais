@@ -36,7 +36,7 @@ I build scalable ServiceNow solutions: scoped applications, API integrations and
 
 <h2>💼 Skills</h2>
 - ServiceNow: Development & Configuration, Flow Designer, Scripted REST APIs, IntegrationHub, Scoped Applications, CMDB<br/>
-- Programming Languages: JavaScript, Java,<br/>
+- Programming Languages: JavaScript, Java, C# (.NET Desktop Applications)<br/>
 - Web Development: JavaScript, HTML/CSS, XML/JSON<br/>
 - Database Management: SQL<br/>
 - Tools: Postman, Git<br/>
